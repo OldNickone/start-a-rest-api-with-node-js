@@ -52,6 +52,18 @@
       "created_at": "2026-12-06T22:58:49.232Z",
       "sender": "macOS",
       "is_cancelled": false
+    },
+    {
+      "id": "0be8383d-5b8e-4e50-9692-c0fc1485738f",
+      "role": "user",
+      "content": "I’m gonna need help to set up my GitHub and right now this is the first repository that is made right now. I’m gonna need help to navigate this, to set it up and everything",
+      "status": "pending",
+      "model": "auto",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-06T23:01:28.244Z",
+      "sender": "ios",
+      "is_cancelled": false
     }
   ]
 }
