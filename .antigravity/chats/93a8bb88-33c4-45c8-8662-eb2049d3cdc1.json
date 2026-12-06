@@ -40,6 +40,18 @@
       "created_at": "2026-12-06T22:58:33.784Z",
       "sender": "ios",
       "is_cancelled": false
+    },
+    {
+      "id": "767d6bdb-95a9-416a-abfa-0bb7622d9b4c",
+      "role": "agent",
+      "content": "Your project is already saved—all files (including `package.json`, `src/`, `test/`, and `README.md`) are committed on `main` with a clean working tree, and your workspace is kept automatically.\n\nIf you'd also like to save it to GitHub, tap the **GitHub mark at the top of the chat** to connect a repository—your full history will go there automatically when you do.",
+      "status": "completed",
+      "model": "auto",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "b739af3b-eaaa-4a7c-80a6-f692dbb8a39a",
+      "created_at": "2026-12-06T22:58:49.232Z",
+      "sender": "macOS",
+      "is_cancelled": false
     }
   ]
 }
