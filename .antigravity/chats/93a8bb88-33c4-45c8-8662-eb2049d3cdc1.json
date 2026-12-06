@@ -4,5 +4,18 @@
   "createdAt": "2026-12-06T22:53:52.735Z",
   "filename": "93a8bb88-33c4-45c8-8662-eb2049d3cdc1.json",
   "geminiStarted": false,
-  "messages": []
+  "messages": [
+    {
+      "id": "feb0dd66-10d8-4d7e-9fa6-306744e3de4b",
+      "role": "user",
+      "content": "Start a REST API with Node.js",
+      "status": "pending",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-06T22:56:01.668Z",
+      "sender": "ios",
+      "is_cancelled": false
+    }
+  ]
 }
